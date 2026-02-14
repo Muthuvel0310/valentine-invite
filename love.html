@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lover's Day Celebration</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="invitation-card">
+    <h1>💖 Happy Valentine's Day 💖</h1>
+    <h2>❤️ Together Forever ❤️</h2>
+
+    <!-- Just a button -->
+    <button onclick="showConfirmation()">Confirm Your Love</button>
+
+    <!-- Final Confirmation -->
+    <p id="confirmation-message">💞 Happy Lover’s Day! 💞</p>
+  </div>
+
+  <!-- Floating hearts -->
+  <div class="hearts">
+    <span>❤️</span>
+    <span>💖</span>
+    <span>💕</span>
+    <span>💞</span>
+    <span>💓</span>
+  </div>
+
+  <script>
+    // Hide confirmation initially
+    document.getElementById("confirmation-message").style.display = "none";
+
+    function showConfirmation() {
+      // Hide the button
+      document.querySelector("button").style.display = "none";
+
+      // Show confirmation message
+      const message = document.getElementById("confirmation-message");
+      message.innerHTML = `💞 Your love is confirmed! 💞<br>
+      “May your journey together be filled with endless love, laughter, and unforgettable memories.”`;
+      message.style.display = "block";
+    }
+  </script>
+</body>
+</html>
